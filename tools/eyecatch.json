@@ -105,5 +105,6 @@
   {"slug": "juku-paperless-susumekata", "title": "塾のペーパーレス化、|どこから始める？", "subtitle": "紙を減らす順番と残す線引き"},
   {"slug": "sotsujuku-okuridashi-sotsugyosei", "title": "卒塾生の送り出し、|退塾と同じ扱いになってない？", "subtitle": "最終月の事務と最後の面談の型"},
   {"slug": "nyujuku-tetsuzuki-nagare-shorui", "title": "塾の入塾手続き、|毎回バタバタしていない？", "subtitle": "書類・規約・初回請求の段取り"},
-  {"slug": "juku-kyoshitsu-iten-hogosha-annai", "title": "塾の教室移転、|保護者への案内はいつ？", "subtitle": "告知・住所変更・初日運営の型"}
+  {"slug": "juku-kyoshitsu-iten-hogosha-annai", "title": "塾の教室移転、|保護者への案内はいつ？", "subtitle": "告知・住所変更・初日運営の型"},
+  {"slug": "nenmatsu-nenshi-kyukan-oshirase", "title": "塾の年末年始休み、|いつからいつまで？", "subtitle": "休館日の決め方とお知らせの型"}
 ]
