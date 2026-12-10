@@ -108,5 +108,6 @@
   {"slug": "juku-kyoshitsu-iten-hogosha-annai", "title": "塾の教室移転、|保護者への案内はいつ？", "subtitle": "告知・住所変更・初日運営の型"},
   {"slug": "nenmatsu-nenshi-kyukan-oshirase", "title": "塾の年末年始休み、|いつからいつまで？", "subtitle": "休館日の決め方とお知らせの型"},
   {"slug": "hogosha-tsutaenikui-koto-tsutaekata", "title": "保護者に伝えにくいこと、|どう伝えていますか？", "subtitle": "記録と順番で伝え方を型にする"},
-  {"slug": "juku-class-wake-kijun", "title": "塾のクラス分け、|基準は決めていますか？", "subtitle": "編成・クラス替え・伝え方の型"}
+  {"slug": "juku-class-wake-kijun", "title": "塾のクラス分け、|基準は決めていますか？", "subtitle": "編成・クラス替え・伝え方の型"},
+  {"slug": "machigai-tokinaoshi-shikumi", "title": "間違えた問題の解き直し、|やりっぱなしになってない？", "subtitle": "記録・再出題・確認の型"}
 ]
