@@ -110,5 +110,6 @@
   {"slug": "hogosha-tsutaenikui-koto-tsutaekata", "title": "保護者に伝えにくいこと、|どう伝えていますか？", "subtitle": "記録と順番で伝え方を型にする"},
   {"slug": "juku-class-wake-kijun", "title": "塾のクラス分け、|基準は決めていますか？", "subtitle": "編成・クラス替え・伝え方の型"},
   {"slug": "machigai-tokinaoshi-shikumi", "title": "間違えた問題の解き直し、|やりっぱなしになってない？", "subtitle": "記録・再出題・確認の型"},
-  {"slug": "koko-nyushi-mensetsu-sakubun-taisaku", "title": "高校入試の面接練習、|直前に慌てていない？", "subtitle": "対象把握・日程・記録の型"}
+  {"slug": "koko-nyushi-mensetsu-sakubun-taisaku", "title": "高校入試の面接練習、|直前に慌てていない？", "subtitle": "対象把握・日程・記録の型"},
+  {"slug": "hogosha-oshirase-bunrei-template", "title": "保護者へのお知らせ文、|毎回ゼロから書いてない？", "subtitle": "文例テンプレートと送信前の確認"}
 ]
