@@ -112,5 +112,6 @@
   {"slug": "machigai-tokinaoshi-shikumi", "title": "間違えた問題の解き直し、|やりっぱなしになってない？", "subtitle": "記録・再出題・確認の型"},
   {"slug": "koko-nyushi-mensetsu-sakubun-taisaku", "title": "高校入試の面接練習、|直前に慌てていない？", "subtitle": "対象把握・日程・記録の型"},
   {"slug": "hogosha-oshirase-bunrei-template", "title": "保護者へのお知らせ文、|毎回ゼロから書いてない？", "subtitle": "文例テンプレートと送信前の確認"},
-  {"slug": "bukatsu-ryoritsu-yobi-henko-juku", "title": "部活と塾の両立、|曜日変更にどう応える？", "subtitle": "時間割・振替・保護者連絡の型"}
+  {"slug": "bukatsu-ryoritsu-yobi-henko-juku", "title": "部活と塾の両立、|曜日変更にどう応える？", "subtitle": "時間割・振替・保護者連絡の型"},
+  {"slug": "jugyo-kaisu-shukujitsu-gessha-rule", "title": "祝日で授業が少ない月、|月謝はどう説明する？", "subtitle": "年間回数と休講日の決め方"}
 ]
