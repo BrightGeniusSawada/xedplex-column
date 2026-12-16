@@ -114,5 +114,6 @@
   {"slug": "hogosha-oshirase-bunrei-template", "title": "保護者へのお知らせ文、|毎回ゼロから書いてない？", "subtitle": "文例テンプレートと送信前の確認"},
   {"slug": "bukatsu-ryoritsu-yobi-henko-juku", "title": "部活と塾の両立、|曜日変更にどう応える？", "subtitle": "時間割・振替・保護者連絡の型"},
   {"slug": "jugyo-kaisu-shukujitsu-gessha-rule", "title": "祝日で授業が少ない月、|月謝はどう説明する？", "subtitle": "年間回数と休講日の決め方"},
-  {"slug": "hattatsu-tokusei-seito-ukeire-juku", "title": "発達特性のある生徒、|塾でどう受け入れる？", "subtitle": "面談・授業の工夫・情報共有の型"}
+  {"slug": "hattatsu-tokusei-seito-ukeire-juku", "title": "発達特性のある生徒、|塾でどう受け入れる？", "subtitle": "面談・授業の工夫・情報共有の型"},
+  {"slug": "haru-seito-boshu-keikaku-kojinjuku", "title": "春の生徒募集、|いつから何をする？", "subtitle": "在籍見込みから逆算する段取り"}
 ]
