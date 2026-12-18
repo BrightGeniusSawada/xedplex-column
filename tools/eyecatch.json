@@ -116,5 +116,6 @@
   {"slug": "jugyo-kaisu-shukujitsu-gessha-rule", "title": "祝日で授業が少ない月、|月謝はどう説明する？", "subtitle": "年間回数と休講日の決め方"},
   {"slug": "hattatsu-tokusei-seito-ukeire-juku", "title": "発達特性のある生徒、|塾でどう受け入れる？", "subtitle": "面談・授業の工夫・情報共有の型"},
   {"slug": "haru-seito-boshu-keikaku-kojinjuku", "title": "春の生徒募集、|いつから何をする？", "subtitle": "在籍見込みから逆算する段取り"},
-  {"slug": "jimu-staff-yatou-timing-kojinjuku", "title": "事務スタッフ、|いつ雇えばいい？", "subtitle": "任せる業務の切り出し方"}
+  {"slug": "jimu-staff-yatou-timing-kojinjuku", "title": "事務スタッフ、|いつ雇えばいい？", "subtitle": "任せる業務の切り出し方"},
+  {"slug": "gakko-betsu-joho-kanri-juku", "title": "学校ごとのテスト日程、|どう集めて管理する？", "subtitle": "学校別情報表と更新の型"}
 ]
