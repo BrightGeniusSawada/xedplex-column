@@ -123,5 +123,6 @@
   {"slug": "jugyochu-jishin-hinan-hikiwatashi", "title": "授業中に地震が起きたら、|塾はどう動く？", "subtitle": "避難・在室確認・引き渡しの型"},
   {"slug": "sogogata-senbatsu-shien-kojinjuku", "title": "総合型・推薦の対策、|個人塾はどこまで支援する？", "subtitle": "締切・添削・保護者共有の型"},
   {"slug": "kobetsu-shido-1tai2-jugyo-mawashikata", "title": "個別指導の1対2授業、|どう回す？", "subtitle": "待ち時間をなくす授業の型"},
-  {"slug": "shogaku-teigakunen-ukeire-juku", "title": "小学校低学年の生徒、|塾でどう受け入れる？", "subtitle": "授業・送迎・保護者連絡の型"}
+  {"slug": "shogaku-teigakunen-ukeire-juku", "title": "小学校低学年の生徒、|塾でどう受け入れる？", "subtitle": "授業・送迎・保護者連絡の型"},
+  {"slug": "chugaku-juken-ukeire-kojinjuku", "title": "中学受験の相談、|個人塾はどこまで対応？", "subtitle": "対応範囲と計画・共有の型"}
 ]
